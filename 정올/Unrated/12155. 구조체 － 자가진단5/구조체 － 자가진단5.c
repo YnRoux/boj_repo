@@ -7,7 +7,7 @@ struct Person {
     float weight;
 };
 
-void bubble_sort (struct Person p[], int n)
+void bubble_sort (struct Person *p, int n)
 {
     struct Person temp;
     for (int i = 0; i < n - 1; ++i) {
